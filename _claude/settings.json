@@ -186,7 +186,16 @@
     ]
   },
   "enabledPlugins": {
-    "datadog@claude-plugins-official": true
+    "datadog@claude-plugins-official": true,
+    "slack@slack": true
+  },
+  "extraKnownMarketplaces": {
+    "slack": {
+      "source": {
+        "source": "github",
+        "repo": "slackapi/slack-skills-plugin"
+      }
+    }
   },
   "modelSettings": {
     "claude-opus-5-5": {
@@ -198,5 +207,6 @@
   "skipDangerousModePermissionPrompt": true,
   "theme": "auto",
   "editorMode": "vim",
-  "preferredNotifChannel": "terminal_bell"
+  "preferredNotifChannel": "terminal_bell",
+  "switchModelsOnFlag": false
 }
