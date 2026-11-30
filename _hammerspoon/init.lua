@@ -108,4 +108,10 @@ hs.pathwatcher.new(hs.configdir, function(files)
   end
 end):start()
 
+-- Mac OS is so bad there literally isn't a way to suspend from keyboard without
+-- a manual keybind.
+hs.hotkey.bind({ "ctrl", "alt", "cmd" }, "q", function()
+  hs.caffeinate.systemSleep()
+end)
+
 hs.alert.show("Hammerspoon config loaded")
