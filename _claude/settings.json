@@ -71,7 +71,9 @@
   },
   "enabledPlugins": {
     "datadog@claude-plugins-official": true,
-    "slack@slack": true
+    "slack@slack": true,
+    "ht-artifacts@ai-common": true,
+    "mattpocock-skills@claude-plugins-official": true
   },
   "extraKnownMarketplaces": {
     "slack": {
