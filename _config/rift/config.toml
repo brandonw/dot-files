@@ -391,6 +391,7 @@ app_rules = [
 	{ app_id = "com.qobuz.desktop",           floating = true, workspace = "7", manage = false },
 	{ app_id = "us.zoom.xos",                 floating = true, workspace = "7", manage = false },
 	{ app_id = "com.tinyspeck.slackmacgap",   floating = true, workspace = "8", manage = false },
+	{ app_id = "com.granola.app",             floating = true, workspace = "8", manage = false },
 	{ app_id = "org.mozilla.firefox",         floating = true, workspace = "9", manage = false },
 ]
 
